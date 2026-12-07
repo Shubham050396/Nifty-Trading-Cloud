@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-04T10:14:39+05:30",
+  "updated": "2026-12-07T19:36:36+05:30",
   "headline": "\u274c Not trading",
   "phase": "failed",
-  "window": "10:14 \u2192 15:15 IST (trading day)",
+  "window": "19:36 \u2192 19:41 IST (check run (after the trading day))",
   "vix": null,
   "vix_limit": 13.5,
   "vix_min": 13.5,
-  "run_url": "https://github.com/Shubham050396/Nifty-Trading-Cloud/actions/runs/47268775760",
+  "run_url": "https://github.com/Shubham050396/Nifty-Trading-Cloud/actions/runs/47837937026",
   "notices": [
     "The Dhan token expired at 07 Oct 21:50 IST. Paste a fresh one into the DHAN_ACCESS_TOKEN secret, then start this workflow again from the Actions tab."
   ],
   "token_text": "**EXPIRED**",
   "token_expires": 1791390053,
-  "stop_at": "2026-12-04T15:15:00+05:30",
+  "stop_at": "2026-12-07T19:41:35+05:30",
   "strategies": {
     "credit_spreads": {
       "name": "NIFTY Credit Spreads",
