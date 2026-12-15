@@ -1,8 +1,8 @@
 # NIFTY Cloud report
 
-**❌ Not trading** · updated 15 Dec 2026 01:27 IST · [this run](https://github.com/Shubham050396/Nifty-Trading-Cloud/actions/runs/49378757568)
+**❌ Not trading** · updated 16 Dec 2026 05:13 IST · [this run](https://github.com/Shubham050396/Nifty-Trading-Cloud/actions/runs/49676586753)
 
-India VIX **-** (kill above 13.50, trade only above 13.50) · Dhan token: **EXPIRED** · trading window: 01:27 → 01:32 IST (check run (before the market opens))
+India VIX **-** (kill above 13.50, trade only above 13.50) · Dhan token: **EXPIRED** · trading window: 05:13 → 05:18 IST (check run (before the market opens))
 
 > ⚠️ The Dhan token expired at 07 Oct 21:50 IST. Paste a fresh one into the DHAN_ACCESS_TOKEN secret, then start this workflow again from the Actions tab.
 
